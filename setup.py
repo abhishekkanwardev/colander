@@ -1,6 +1,8 @@
 from babel.messages import frontend as babel
 from setuptools import setup
 
+import utils.transport
+import utils.session
 setup(
     cmdclass={
         'compile_catalog': babel.compile_catalog,
